@@ -4,6 +4,23 @@ import './App.css'
 const projects = {
   fullstack: [
     {
+      label: 'CYBERSECURITY & FULL-STACK APPLICATION',
+      title: 'SentinelX – Security Monitoring Platform',
+      description:
+        'A full-stack security monitoring application for tracking security events, investigating alerts, analysing threats, and managing incident resolution.',
+      technologies: [
+        'React',
+        'Django',
+        'Django REST Framework',
+        'PostgreSQL',
+        'Python',
+        'REST API',
+      ],
+      href: 'https://github.com/kelvindylan965-bot/SentinelX',
+      demoHref: 'https://sentinel-x-three-gamma.vercel.app',
+      status: 'Deployed',
+    },
+    {
       label: 'FULL-STACK APPLICATION',
       title: 'Business Operations Platform',
       description:
@@ -99,16 +116,29 @@ function ProjectCard({ project, type }) {
         ))}
       </div>
 
-      {project.href && (
-        <a
-          className="text-link"
-          href={project.href}
-          target="_blank"
-          rel="noreferrer"
-        >
-          View GitHub repository <span aria-hidden="true">↗</span>
-        </a>
-      )}
+      <div className="project-actions">
+        {project.demoHref && (
+          <a
+            className="text-link"
+            href={project.demoHref}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Live Demo <span aria-hidden="true">↗</span>
+          </a>
+        )}
+
+        {project.href && (
+          <a
+            className="text-link"
+            href={project.href}
+            target="_blank"
+            rel="noreferrer"
+          >
+            View GitHub Repository <span aria-hidden="true">↗</span>
+          </a>
+        )}
+      </div>
 
       {project.status && (
         <span className="project-status">{project.status}</span>
@@ -121,7 +151,13 @@ function ProjectGroup({ title, description, projects: items, type, id }) {
   return (
     <section className={`project-group ${type}-group`} id={id}>
       <div className="project-group-heading">
-        <p className="eyebrow">{type === 'fullstack' ? 'SOFTWARE DEVELOPMENT' : type === 'networking' ? 'NETWORK INFRASTRUCTURE & SUPPORT' : 'DEFENSIVE SECURITY & PRACTICE'}</p>
+        <p className="eyebrow">
+          {type === 'fullstack'
+            ? 'SOFTWARE DEVELOPMENT'
+            : type === 'networking'
+              ? 'NETWORK INFRASTRUCTURE & SUPPORT'
+              : 'DEFENSIVE SECURITY & PRACTICE'}
+        </p>
         <h3>{title}</h3>
         <p>{description}</p>
       </div>
