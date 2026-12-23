@@ -25,18 +25,32 @@ const projects = {
       title: 'Business Operations Platform',
       description:
         'A business management application bringing together customers, products, inventory, orders, payments, and expenses.',
-      technologies: ['React', 'Vite', 'Node.js', 'Express.js', 'PostgreSQL', 'JWT'],
+      technologies: [
+        'React',
+        'Vite',
+        'Node.js',
+        'Express.js',
+        'PostgreSQL',
+        'JWT',
+      ],
       href: 'https://github.com/kelvindylan965-bot/business-operations-platform',
       status: 'In development',
     },
   ],
+
   networking: [
     {
       label: 'NETWORK INFRASTRUCTURE',
       title: 'Corporate Network Infrastructure & Troubleshooting',
       description:
         'A documented business network built in Packet Tracer, covering network topology, VLANs, routing, addressing, and connectivity troubleshooting.',
-      technologies: ['Packet Tracer', 'Cisco IOS', 'VLANs', 'Routing', 'IP Addressing'],
+      technologies: [
+        'Packet Tracer',
+        'Cisco IOS',
+        'VLANs',
+        'Routing',
+        'IP Addressing',
+      ],
       href: 'https://github.com/kelvindylan965-bot/corporate-network-infrastructure',
       status: 'Completed',
     },
@@ -45,11 +59,17 @@ const projects = {
       title: 'Network Support, Security & Incident Investigation',
       description:
         'Practical network support and security work, with investigation and troubleshooting documented in the project repository.',
-      technologies: ['Networking', 'Troubleshooting', 'Security', 'Investigation'],
+      technologies: [
+        'Networking',
+        'Troubleshooting',
+        'Security',
+        'Investigation',
+      ],
       href: 'https://github.com/kelvindylan965-bot/network-support-security-investigation',
       status: 'View project',
     },
   ],
+
   cybersecurity: [
     {
       label: 'NETWORK SECURITY',
@@ -80,7 +100,12 @@ const projects = {
       title: 'Web Application Security Testing',
       description:
         'Tested OWASP Juice Shop using passive scanning, Python report summarisation, and authenticated access-control checks.',
-      technologies: ['OWASP Juice Shop', 'OWASP ZAP', 'Python', 'Access Control'],
+      technologies: [
+        'OWASP Juice Shop',
+        'OWASP ZAP',
+        'Python',
+        'Access Control',
+      ],
       href: 'https://github.com/kelvindylan965-bot/web-app-security-testing',
     },
     {
@@ -158,13 +183,18 @@ function ProjectGroup({ title, description, projects: items, type, id }) {
               ? 'NETWORK INFRASTRUCTURE & SUPPORT'
               : 'DEFENSIVE SECURITY & PRACTICE'}
         </p>
+
         <h3>{title}</h3>
         <p>{description}</p>
       </div>
 
       <div className="project-grid">
         {items.map((project) => (
-          <ProjectCard key={project.title} project={project} type={type} />
+          <ProjectCard
+            key={project.title}
+            project={project}
+            type={type}
+          />
         ))}
       </div>
     </section>
@@ -193,7 +223,9 @@ function App() {
       <main>
         <section className="hero section" id="home">
           <div className="hero-content">
-            <p className="eyebrow">FULL-STACK DEVELOPER · IT &amp; SECURITY</p>
+            <p className="eyebrow">
+              FULL-STACK DEVELOPER · IT &amp; SECURITY
+            </p>
 
             <h1>
               Building digital solutions.
@@ -211,13 +243,22 @@ function App() {
               <a className="button button-primary" href="#projects">
                 Explore my work
               </a>
+
               <a className="button button-secondary" href="#contact">
                 Contact me
               </a>
             </div>
 
             <div className="hero-tags">
-              {['HTML', 'CSS', 'JavaScript', 'React', 'Node.js', 'Express.js', 'PostgreSQL'].map((item) => (
+              {[
+                'HTML',
+                'CSS',
+                'JavaScript',
+                'React',
+                'Node.js',
+                'Express.js',
+                'PostgreSQL',
+              ].map((item) => (
                 <span key={item}>{item}</span>
               ))}
             </div>
@@ -241,8 +282,8 @@ function App() {
               <p><span className="code-muted">05</span> &nbsp;&nbsp; <span className="code-green">'JavaScript'</span></p>
               <p><span className="code-muted">06</span> &nbsp; ],</p>
               <p><span className="code-muted">07</span> &nbsp; backend: [</p>
-              <p><span className="code-muted">08</span> &nbsp;&nbsp; <span className="code-green">'Node.js'</span>,</p>
-              <p><span className="code-muted">09</span> &nbsp;&nbsp; <span className="code-green">'Express.js'</span>,</p>
+              <p><span className="code-muted">08</span> &nbsp;&nbsp; <span className="code-green">'Django'</span>,</p>
+              <p><span className="code-muted">09</span> &nbsp;&nbsp; <span className="code-green">'Node.js'</span>,</p>
               <p><span className="code-muted">10</span> &nbsp;&nbsp; <span className="code-green">'PostgreSQL'</span></p>
               <p><span className="code-muted">11</span> &nbsp; ]</p>
               <p><span className="code-muted">12</span> {'}'}</p>
@@ -264,6 +305,7 @@ function App() {
               enjoy learning how technology works and using that knowledge
               to solve practical problems.
             </p>
+
             <p>
               My learning combines full-stack web development through
               freeCodeCamp with networking and cybersecurity training through
@@ -278,11 +320,13 @@ function App() {
               <h3>Build</h3>
               <p>Create practical web applications and APIs.</p>
             </article>
+
             <article className="fact-card">
               <span className="fact-number">02</span>
               <h3>Understand</h3>
               <p>Learn networks, systems, and how they connect.</p>
             </article>
+
             <article className="fact-card">
               <span className="fact-number">03</span>
               <h3>Improve</h3>
@@ -305,14 +349,27 @@ function App() {
           <div className="specialty-grid">
             <article className="specialty-card development-card">
               <div className="specialty-icon">&lt;/&gt;</div>
+
               <h3>Frontend Development</h3>
+
               <p>
                 Building responsive, user-friendly web interfaces using HTML,
                 CSS, JavaScript, and React. Working with reusable components,
-                JSX, styling, and Vite to develop modern web applications.
+                routing, data visualisation, and modern frontend tooling.
               </p>
+
               <div className="skill-list">
-                {['HTML5', 'CSS3', 'JavaScript', 'React', 'JSX', 'Vite', 'Responsive Design'].map((item) => (
+                {[
+                  'HTML5',
+                  'CSS3',
+                  'JavaScript',
+                  'React',
+                  'JSX',
+                  'Vite',
+                  'React Router',
+                  'Recharts',
+                  'Responsive Design',
+                ].map((item) => (
                   <span key={item}>{item}</span>
                 ))}
               </div>
@@ -320,14 +377,29 @@ function App() {
 
             <article className="specialty-card development-card">
               <div className="specialty-icon">{'{ }'}</div>
+
               <h3>Backend Development</h3>
+
               <p>
-                Building server-side applications and REST APIs with Node.js
-                and Express.js, connecting PostgreSQL databases, and
-                implementing authentication, validation, and access control.
+                Building server-side applications and REST APIs using Python
+                with Django and Django REST Framework, as well as Node.js
+                and Express.js. Working with databases, authentication,
+                validation, and access control.
               </p>
+
               <div className="skill-list">
-                {['Node.js', 'Express.js', 'REST APIs', 'PostgreSQL', 'SQL', 'JWT Authentication', 'Authorization'].map((item) => (
+                {[
+                  'Python',
+                  'Django',
+                  'Django REST Framework',
+                  'Node.js',
+                  'Express.js',
+                  'REST APIs',
+                  'PostgreSQL',
+                  'SQL',
+                  'Authentication',
+                  'Authorization',
+                ].map((item) => (
                   <span key={item}>{item}</span>
                 ))}
               </div>
@@ -347,19 +419,79 @@ function App() {
             <article className="fact-card">
               <span className="fact-number">01</span>
               <h3>Frontend</h3>
-              <p>React renders the interface and sends requests to the backend API.</p>
+              <p>
+                React renders the interface and sends requests to the
+                backend API.
+              </p>
             </article>
+
             <article className="fact-card">
               <span className="fact-number">02</span>
               <h3>Backend</h3>
-              <p>Node.js and Express.js handle requests, apply business rules, and return responses.</p>
+              <p>
+                Backend services handle requests, apply business rules,
+                and return responses.
+              </p>
             </article>
+
             <article className="fact-card">
               <span className="fact-number">03</span>
               <h3>Database</h3>
-              <p>PostgreSQL stores and retrieves application data through database queries.</p>
+              <p>
+                PostgreSQL stores and retrieves application data through
+                database queries.
+              </p>
             </article>
           </div>
+
+          <div className="section-heading workflow-heading">
+            <p className="eyebrow">CURRENTLY EXPANDING</p>
+            <h2>In Development</h2>
+            <p className="section-description">
+              Continuing to expand my practical projects with new
+              capabilities and real-world applications.
+            </p>
+          </div>
+
+          <article className="specialty-card development-card">
+            <div className="specialty-icon">SEC</div>
+
+            <p className="project-label">CYBERSECURITY PROJECT</p>
+
+            <h3>SentinelX – Advanced Security Monitoring</h3>
+
+            <p>
+              Expanding SentinelX from a security alert and incident
+              management platform into a more comprehensive security
+              monitoring system.
+            </p>
+
+            <div className="skill-list">
+              {[
+                'Windows Event Log Collection',
+                'Linux System Log Collection',
+                'Security Event Ingestion',
+                'Automated Threat Detection',
+                'Suspicious Login Monitoring',
+                'Real-Time Security Alerts',
+              ].map((item) => (
+                <span key={item}>{item}</span>
+              ))}
+            </div>
+
+            <span className="project-status">In Development</span>
+
+            <div className="project-actions">
+              <a
+                className="text-link"
+                href="https://github.com/kelvindylan965-bot/SentinelX"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View SentinelX Repository <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
         </section>
 
         <section id="cybersecurity" className="section cybersecurity-section">
@@ -496,7 +628,9 @@ function App() {
             <article className="education-item">
               <div>
                 <h3>Bachelor of Science</h3>
-                <p>Jomo Kenyatta University of Agriculture and Technology</p>
+                <p>
+                  Jomo Kenyatta University of Agriculture and Technology
+                </p>
                 <span>Mathematics and Physics</span>
               </div>
               <span className="education-type">Degree</span>
@@ -539,9 +673,13 @@ function App() {
             </p>
 
             <div className="contact-actions">
-              <a className="button button-primary" href="mailto:kelvinngetich965@gmail.com">
+              <a
+                className="button button-primary"
+                href="mailto:kelvinngetich965@gmail.com"
+              >
                 Email me
               </a>
+
               <a
                 className="button button-secondary"
                 href="https://github.com/kelvindylan965-bot"
@@ -559,7 +697,9 @@ function App() {
         <a className="logo" href="#home">
           Kelvin<span>.</span>
         </a>
+
         <p>Designed and developed by Kelvin Kiptoo Ngetich.</p>
+
         <a href="#home">Back to top ↑</a>
       </footer>
     </div>
